@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="stylesheet" href="style.css" />
+	<script src="script.js" defer></script>
+</head>
+<body>
+	<section class="gallery">
+		<h2 class="gallery__title">Галерея</h2>
+		<div class="gallery__controls">
+			<button type="button" class="gallery__btn gallery__btn_dogs" id="btnDogs">Собачки</button>
+			<button type="button" class="gallery__btn gallery__btn_cats" id="btnCats">Котики</button>
+			<button type="button" class="gallery__btn gallery__btn_placeholder" id="btnPlaceholder">Фото</button>
+		</div>
+		<div class="gallery__loader" id="loader" aria-hidden="true">Загрузка…</div>
+		<div class="gallery__grid" id="galleryGrid"></div>
+		<div class="gallery__error" id="galleryError" role="alert"></div>
+	</section>
+</body>
+</html>
